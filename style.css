@@ -1,0 +1,73 @@
+    .attribution { font-size: 11px; text-align: center; margin-top: 2rem; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    .nav-link {
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+    .nav-link:hover {
+      color: hsl(0, 94%, 66%); /* Red 400 */
+    }
+
+    .hero {
+      padding: 4rem 2rem;
+      background-color: hsl(0, 0%, 98%);
+    }
+    .hero h5 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.125rem;
+      margin-bottom: 2rem;
+      line-height: 1.6;
+      color: hsl(229, 6%, 66%);
+    }
+    .hero  {
+      margin-right: 1rem;
+      padding: 12px 24px;
+      font-weight: 600;
+    }
+
+    .section.center {
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+    .section.center h6 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .section.center p {
+      font-size: 1.125rem;
+      color: hsl(229, 6%, 66%);
+      max-width: 700px;
+      margin: 0 auto;
+    }
+  .browser-img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin: 30px auto 10px;
+}
+
+.dotted-line {
+  border: none;
+  border-top: 2px dotted #ddd;
+  margin: 20px 0;
+}
+.stay-section {
+  background-color: #5368df; 
+}
+
+.stay-section input {
+  height: 50px;
+  border-radius: 8px;
+}
+
+.stay-section button {
+  height: 50px;
+  border-radius: 8px;
+  font-weight: 500;
+}

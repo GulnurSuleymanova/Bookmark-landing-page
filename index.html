@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Bookmark landing page</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary py-3">
+      <div class="container">
+        <a class="navbar-brand" href="#"
+          ><img src="./images/logo-bookmark.svg" alt="Logo"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Features</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            <li class="nav-item">
+              <button class="btn btn-outline-danger ms-lg-3">Login</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <h5>A Simple Bookmark Manager</h5>
+            <p>
+              A clean and simple interface to organize your favourite websites.
+              Open a new browser tab and see your sites load instantly. Try it
+              for free.
+            </p>
+            <button class="btn btn-outline-secondary">Get it on Chrome</button>
+            <button class="btn btn-outline-secondary">Get it on Firefox</button>
+          </div>
+          <div class="col-md-6 text-center">
+            <img
+              src="./images/illustration-hero.svg"
+              class="img-fluid"
+              alt="Hero Illustration"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section center">
+      <h6>Features</h6>
+      <p>
+        Our aim is to make it quick and easy for you to access your favourite
+        websites. Your bookmarks sync between your devices so you can access
+        them on the go.
+      </p>
+
+      <div class="slider mt-4">
+        <ul class="nav nav-tabs justify-content-center" id="sliderTabs">
+          <li class="nav-item">
+            <a class="nav-link active" href="#" data-target="a"
+              >Simple Bookmarking</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-target="b">Speedy Searching</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-target="c">Easy Sharing</a>
+          </li>
+        </ul>
+
+        <div class="tab-content mt-3">
+          <div class="tab-pane active" id="a">
+            <div class="row align-items-center">
+              <div class="col-md-4 text-center">
+                <img
+                  src="./images/illustration-features-tab-1.svg"
+                  class="img-fluid"
+                  alt="Bookmark Image"
+                />
+              </div>
+              <div class="col-md-8">
+                <h5>Bookmark in one click</h5>
+                <p>
+                  Organize your bookmarks however you like. Our simple
+                  drag-and-drop interface gives you complete control over how
+                  you manage your favourite sites.
+                </p>
+                <button class="btn btn-outline-secondary">More Info</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="b">
+            <div class="row align-items-center">
+              <div class="col-md-4 text-center">
+                <img
+                  src="./images/illustration-features-tab-2.svg"
+                  class="img-fluid"
+                  alt="Search Image"
+                />
+              </div>
+              <div class="col-md-8">
+                <h5>Intelligent search</h5>
+                <p>
+                  Our powerful search feature will help you find saved sites in
+                  no time at all. No need to trawl through all of your
+                  bookmarks.
+                </p>
+                <button class="btn btn-outline-secondary">More Info</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="c">
+            <div class="row align-items-center">
+              <div class="col-md-4 text-center">
+                <img
+                  src="./images/illustration-features-tab-3.svg"
+                  class="img-fluid"
+                  alt="Share Image"
+                />
+              </div>
+              <div class="col-md-8">
+                <h5>Share your bookmarks</h5>
+                <p>
+                  Easily share your bookmarks and collections with others.
+                  Create a shareable link that you can send at the click of a
+                  button.
+                </p>
+                <button class="btn btn-outline-secondary">More Info</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section text-center py-5">
+      <h6>Download the extension</h6>
+      <p class="mb-5">
+        We’ve got more browsers in the pipeline. Please do let us know if you’ve
+        got a favourite you’d like us to prioritize.
+      </p>
+
+      <div class="container">
+        <div class="row justify-content-center g-4">
+          <div class="col-md-4 col-sm-6">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="/images/logo-chrome.svg"
+                class="card-img-top browser-img"
+                alt="Chrome"
+              />
+              <div class="card-body text-center">
+                <h5 class="card-title">Add to Chrome</h5>
+                <p class="card-text">Minimum version 62</p>
+                <hr class="dotted-line" />
+                <a href="#" class="btn btn-primary w-100"
+                  >Add & Install Extension</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-6">
+            <div class="card h-100 shadow-sm mt-md-4">
+              <img
+                src="/images/logo-firefox.svg"
+                class="card-img-top browser-img"
+                alt="Firefox"
+              />
+              <div class="card-body text-center">
+                <h5 class="card-title">Add to Firefox</h5>
+                <p class="card-text">Minimum version 55</p>
+                <hr class="dotted-line" />
+                <a href="#" class="btn btn-primary w-100"
+                  >Add & Install Extension</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-6">
+            <div class="card h-100 shadow-sm mt-md-5">
+              <img
+                src="/images/logo-opera.svg"
+                class="card-img-top browser-img"
+                alt="Opera"
+              />
+              <div class="card-body text-center">
+                <h5 class="card-title">Add to Opera</h5>
+                <p class="card-text">Minimum version 46</p>
+                <hr class="dotted-line" />
+                <a href="#" class="btn btn-primary w-100"
+                  >Add & Install Extension</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section center">
+      <h6>Frequently Asked Questions</h6>
+      <p>
+        Here are some of our FAQs. If you have any other questions you’d like
+        answered please feel free to email us.
+      </p>
+
+      <div class="container my-5">
+        <div class="accordion col-lg-6 col-md-8 mx-auto" id="accordionExample">
+          <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingOne">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseOne"
+                  aria-expanded="true"
+                  aria-controls="collapseOne"
+                >
+                  What is Bookmark?
+                </button>
+              </h2>
+              <div
+                id="collapseOne"
+                class="accordion-collapse collapse show"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <strong
+                    >Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    Fusce tincidunt justo eget ultricies fringilla. Phasellus
+                    blandit ipsum quis quam ornare mattis.
+                  </strong>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingTwo">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="collapseTwo"
+                >
+                  How can I request a new browser?
+                </button>
+              </h2>
+              <div
+                id="collapseTwo"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingTwo"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <strong
+                    >Vivamus luctus eros aliquet convallis ultricies. Mauris
+                    augue massa, ultricies non ligula. Suspendisse imperdiet.
+                    Vivamus luctus eros aliquet convallis ultricies. Mauris
+                    augue massa, ultricies non ligula. Suspendisse imperdie
+                    tVivamus luctus eros aliquet convallis ultricies. Mauris
+                    augue massa, ultricies non ligula. Suspendisse
+                    imperdiet.</strong
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingThree">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree"
+                  aria-expanded="false"
+                  aria-controls="collapseThree"
+                >
+                  Is there a mobile app?
+                </button>
+              </h2>
+              <div
+                id="collapseThree"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingThree"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <strong>This is the third item's accordion body.</strong> It
+                  is hidden by default, until the collapse plugin adds the
+                  appropriate classes that we use to style each element. These
+                  classes control the overall appearance, as well as the showing
+                  and hiding via CSS transitions. You can modify any of this
+                  with custom CSS or overriding our default variables. It's also
+                  worth noting that just about any HTML can go within the
+                  <code>.accordion-body</code>, though the transition does limit
+                  overflow.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingThree">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree"
+                  aria-expanded="false"
+                  aria-controls="collapseThree"
+                >
+                  What about other Chromium browsers?
+                </button>
+              </h2>
+              <div
+                id="collapseThree"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingThree"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  <strong>This is the third item's accordion body.</strong> It
+                  is hidden by default, until the collapse plugin adds the
+                  appropriate classes that we use to style each element. These
+                  classes control the overall appearance, as well as the showing
+                  and hiding via CSS transitions. You can modify any of this
+                  with custom CSS</strong
+                  >
+                </div>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary w-30 mt-4">More info</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-center">
+      <div class="stay-section py-5">
+        <div class="container text-center">
+          <p class="text-white-50 mb-2">35,000+ already joined</p>
+          <h3 class="text-white mb-4">Stay up-to-date with what we’re doing</h3>
+
+          <div class="d-flex justify-content-center gap-2 flex-wrap">
+            <input
+              type="email"
+              class="form-control w-auto px-4"
+              placeholder="Enter your email"
+            />
+            <button class="btn btn-light px-4">Contact Us</button>
+          </div>
+        </div>
+      </div>
+
+      <p class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+          >Frontend Mentor</a
+        >. Coded by <a href="#">Your Name Here</a>.
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
